@@ -1,0 +1,33 @@
+--- Model Evaluation Report ---
+
+Date: 2026-03-03 11:34:36
+
+--- Evaluation Report for LABEL ---
+Accuracy (LABEL): 0.9480
+                  precision    recall  f1-score   support
+
+     Dermatology     0.9423    1.0000    0.9703        49
+             ENT     0.9286    1.0000    0.9630        52
+Gastroenterology     1.0000    0.9184    0.9574        49
+          Others     0.8846    0.9388    0.9109        49
+     Respiratory     1.0000    0.8824    0.9375        51
+
+        accuracy                         0.9480       250
+       macro avg     0.9511    0.9479    0.9478       250
+    weighted avg     0.9512    0.9480    0.9479       250
+
+--- Evaluation Report for SEVERITY ---
+Accuracy (SEVERITY): 1.0000
+              precision    recall  f1-score   support
+
+        mild     1.0000    1.0000    1.0000       130
+    moderate     1.0000    1.0000    1.0000        80
+      severe     1.0000    1.0000    1.0000        40
+
+    accuracy                         1.0000       250
+   macro avg     1.0000    1.0000    1.0000       250
+weighted avg     1.0000    1.0000    1.0000       250
+
+Confusion matrices (visualizations) are saved as:
+  - confusion_matrix_khoa.png
+  - confusion_matrix_severity.png

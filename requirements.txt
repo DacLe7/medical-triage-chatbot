@@ -1,0 +1,14 @@
+# Data & preprocessing (spec: pyvi hoặc VnCoreNLP cho word segmentation)
+pandas>=1.5.0
+openpyxl>=3.0.0
+pyvi>=0.1.1
+underthesea>=6.0.0
+
+# ViHealthBERT & training
+torch>=1.13.0
+transformers>=4.30.0
+datasets>=2.14.0
+
+# Utils
+scikit-learn>=1.2.0
+tqdm>=4.65.0

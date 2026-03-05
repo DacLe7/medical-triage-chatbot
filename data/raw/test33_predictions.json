@@ -1,0 +1,452 @@
+[
+  {
+    "ID": 1,
+    "Input_Text": "Hôm nay mình hắt hơi với chảy mũi, hơi đau họng chút thôi, ngủ được vẫn ok.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Hô hấp",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "ENT",
+      "Tỉ_Lệ_Khoa": "99.50%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.25%"
+    },
+    "Expected_Label_Mapped": "Respiratory",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 2,
+    "Input_Text": "Từ sáng đau bụng âm ỉ quanh rốn, sốt khoảng 38.5 và đi tiêu lỏng mấy lần.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Tiêu hóa",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Gastroenterology",
+      "Tỉ_Lệ_Khoa": "99.81%",
+      "Mức_Độ": "moderate",
+      "Tỉ_Lệ_Mức_Độ": "74.59%"
+    },
+    "Expected_Label_Mapped": "Gastroenterology",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 3,
+    "Input_Text": "Không thở được, thở rất nhanh, ngực cảm giác ép chặt, khó giữ bình tĩnh.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Hô hấp",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Respiratory",
+      "Tỉ_Lệ_Khoa": "99.27%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "97.69%"
+    },
+    "Expected_Label_Mapped": "Respiratory",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 4,
+    "Input_Text": "Tối qua bị mẩn đỏ nhỏ ở cánh tay, hơi ngứa nhưng chỉ vài nốt, không sốt.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Da liễu",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Dermatology",
+      "Tỉ_Lệ_Khoa": "99.37%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "98.81%"
+    },
+    "Expected_Label_Mapped": "Dermatology",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 5,
+    "Input_Text": "Bị vấp ngã hôm qua, gối sưng to, đau khi đi, mấy tiếng vẫn không bớt.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Chấn thương",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "96.02%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.42%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 6,
+    "Input_Text": "Đột nhiên nói ngọng, tay phải yếu, chóng mặt và lơ mơ một lúc.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Thần kinh",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "99.59%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "97.91%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 7,
+    "Input_Text": "Buồn nôn nhẹ, ăn không ngon từ sáng, vẫn đi làm được nhưng hơi khó chịu.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Tiêu hóa",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Gastroenterology",
+      "Tỉ_Lệ_Khoa": "99.45%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "98.96%"
+    },
+    "Expected_Label_Mapped": "Gastroenterology",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 8,
+    "Input_Text": "Sốt 38.7, ho khan kéo hơn 2 ngày, mệt, khó ngủ vì ho nhiều.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Hô hấp",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Respiratory",
+      "Tỉ_Lệ_Khoa": "99.85%",
+      "Mức_Độ": "moderate",
+      "Tỉ_Lệ_Mức_Độ": "53.73%"
+    },
+    "Expected_Label_Mapped": "Respiratory",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 9,
+    "Input_Text": "Tôi bị tai nạn xe, chân chảy nhiều máu mà cầm không được, đau dữ dội.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Chấn thương",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "73.69%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.16%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 10,
+    "Input_Text": "Hay bị đau đầu nhẹ sau khi ngủ dậy, uống nước, nghỉ ngơi thì giảm.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Thần kinh",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "99.11%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.06%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 11,
+    "Input_Text": "Uống thuốc mới hôm qua thì sáng nay nổi phát ban rộng, ngứa nhiều.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Da liễu",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Dermatology",
+      "Tỉ_Lệ_Khoa": "99.48%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "96.64%"
+    },
+    "Expected_Label_Mapped": "Dermatology",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 12,
+    "Input_Text": "Thở rất khó, môi hơi tím, cảm thấy sắp ngất, không đỡ sau nghỉ.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Hô hấp",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "81.99%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "97.90%"
+    },
+    "Expected_Label_Mapped": "Respiratory",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 13,
+    "Input_Text": "Trượt ngã nhẹ, bầm tím ở cánh tay, vẫn cử động bình thường nhưng hơi đau.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Chấn thương",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "96.73%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.66%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 14,
+    "Input_Text": "Đau đầu dữ dội khác mọi lần, nôn vài lần, không đỡ sau thuốc giảm đau.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Thần kinh",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "98.48%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "98.95%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 15,
+    "Input_Text": "Ói liên tục, không giữ được nước, chóng mặt và mệt, không đi tiểu được.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Tiêu hóa",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "99.71%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "96.07%"
+    },
+    "Expected_Label_Mapped": "Gastroenterology",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 16,
+    "Input_Text": "Khàn tiếng, ho nhẹ, không sốt, chỉ hơi khó ăn vì vướng họng.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Hô hấp",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "ENT",
+      "Tỉ_Lệ_Khoa": "99.61%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "98.64%"
+    },
+    "Expected_Label_Mapped": "Respiratory",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 17,
+    "Input_Text": "Bị vết cắt hơi sâu ở tay, chảy máu đã băng nhưng vẫn đau và khó cử động.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Chấn thương",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Dermatology",
+      "Tỉ_Lệ_Khoa": "86.25%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.73%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 18,
+    "Input_Text": "Sau ăn hải sản mặt bị sưng to, bắt đầu khó nuốt và thấy ngứa khắp người.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Da liễu",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "93.66%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.35%"
+    },
+    "Expected_Label_Mapped": "Dermatology",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 19,
+    "Input_Text": "Táo bón mấy ngày, chỉ khó chịu, không đau nhiều, ăn uống bình thường.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Tiêu hóa",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Gastroenterology",
+      "Tỉ_Lệ_Khoa": "99.47%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "98.95%"
+    },
+    "Expected_Label_Mapped": "Gastroenterology",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 20,
+    "Input_Text": "Khi đi bộ thấy hụt hơi, tức ngực nhẹ, có tiền sử hen, lo quá.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Hô hấp",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Gastroenterology",
+      "Tỉ_Lệ_Khoa": "92.92%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.49%"
+    },
+    "Expected_Label_Mapped": "Respiratory",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 21,
+    "Input_Text": "Người nhà đang co giật liên tục và mất ý thức, lay không tỉnh.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Thần kinh",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "99.67%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "97.75%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 22,
+    "Input_Text": "Mụn nước nhỏ ở mép, đau nhẹ khi ăn đồ cay, chỉ khó chịu thôi.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Da liễu",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Dermatology",
+      "Tỉ_Lệ_Khoa": "97.05%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.53%"
+    },
+    "Expected_Label_Mapped": "Dermatology",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 23,
+    "Input_Text": "Đau bụng dưới âm ỉ, hơi sốt nhẹ 38 độ, lo lắm không biết có cần đi khám ngay không.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Tiêu hóa",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Gastroenterology",
+      "Tỉ_Lệ_Khoa": "99.10%",
+      "Mức_Độ": "moderate",
+      "Tỉ_Lệ_Mức_Độ": "99.54%"
+    },
+    "Expected_Label_Mapped": "Gastroenterology",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 24,
+    "Input_Text": "Ngã từ trên cao xuống, chân gãy hẳn, xương có thể lòi, đau không chịu nổi.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Chấn thương",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "71.23%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.39%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 25,
+    "Input_Text": "Tê ngón tay thoáng qua sau khi gõ máy nhiều, nghỉ một lúc là đỡ.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Thần kinh",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "97.09%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "99.77%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 26,
+    "Input_Text": "Da tay bỗng xuất hiện mảng đỏ, bong vảy, lan rộng trong vài ngày.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Da liễu",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Dermatology",
+      "Tỉ_Lệ_Khoa": "99.70%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "92.96%"
+    },
+    "Expected_Label_Mapped": "Dermatology",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 27,
+    "Input_Text": "Ho ra máu, mệt nhiều, choáng và thấy tụt huyết áp.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Hô hấp",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Respiratory",
+      "Tỉ_Lệ_Khoa": "98.58%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "95.54%"
+    },
+    "Expected_Label_Mapped": "Respiratory",
+    "Expected_Severity_Mapped": "severe"
+  },
+  {
+    "ID": 28,
+    "Input_Text": "Ợ hơi, chướng bụng sau bữa nhiều dầu mỡ, ngồi nghỉ một lúc thì đỡ.",
+    "Severity": "Nhẹ",
+    "Symptom_Category": "Tiêu hóa",
+    "Expected_Action": "Tư vấn từ xa",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Gastroenterology",
+      "Tỉ_Lệ_Khoa": "99.69%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "96.04%"
+    },
+    "Expected_Label_Mapped": "Gastroenterology",
+    "Expected_Severity_Mapped": "mild"
+  },
+  {
+    "ID": 29,
+    "Input_Text": "Choáng váng, tim đập nhanh, hôm nay bị ngất nhẹ một lần rồi tỉnh.",
+    "Severity": "Trung bình",
+    "Symptom_Category": "Thần kinh",
+    "Expected_Action": "Khám bác sĩ",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Others",
+      "Tỉ_Lệ_Khoa": "97.04%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "98.24%"
+    },
+    "Expected_Label_Mapped": "Others",
+    "Expected_Severity_Mapped": "moderate"
+  },
+  {
+    "ID": 30,
+    "Input_Text": "Toàn thân nổi mề đay lớn, khó thở và môi bị sưng, đang rất lo.",
+    "Severity": "Nặng",
+    "Symptom_Category": "Da liễu",
+    "Expected_Action": "Cấp cứu",
+    "Model_Prediction": {
+      "Khoa_Điều_Phối": "Dermatology",
+      "Tỉ_Lệ_Khoa": "98.96%",
+      "Mức_Độ": "mild",
+      "Tỉ_Lệ_Mức_Độ": "97.39%"
+    },
+    "Expected_Label_Mapped": "Dermatology",
+    "Expected_Severity_Mapped": "severe"
+  }
+]

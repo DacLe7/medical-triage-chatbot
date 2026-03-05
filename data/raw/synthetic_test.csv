@@ -1,0 +1,51 @@
+text,label,severity
+bác sĩ ơi bé nhà em ho húng hắng suốt thôi mà vẫn ăn ngủ được không sốt gì hết,Respiratory,mild
+con em tự nhiên sổ mũi nước trong chảy lòng thòng rồi nhảy mũi liên tục nhìn thương lắm,Respiratory,mild
+bé bị khò khè nhẹ nhẹ ban đêm mà ban ngày vẫn chạy nhảy bình thường,Respiratory,mild
+thằng cu nhà em ho chút chút kiểu ho gió thôi không thấy mệt nhiều,Respiratory,mild
+bé ho nhiều hơn từ chiều tới giờ người hơi hầm hập mà chưa tới mức lả,Respiratory,moderate
+con thở nghe rít rít trong cổ ngực phập phồng thấy rõ em lo quá,Respiratory,moderate
+bé ho đờm đặc quánh khạc không ra cứ ọc ọc nhìn xót ruột ghê,Respiratory,moderate
+bác sĩ ơi bé thở dốc quá môi hơi tím tím ôm lên là lả đi luôn,Respiratory,severe
+con đang ngủ tự nhiên thở khò khè dữ lắm rút lõm lồng ngực nhìn sợ quá,Respiratory,severe
+bé sốt cao rồi thở nhanh hổn hển gọi hỏi không trả lời cứ lơ mơ,Respiratory,severe
+bé nhà em đi ngoài phân hơi lỏng chút xíu ngày 2 lần thôi vẫn bú khỏe, Gastroenterology,mild
+con ăn xong hay nôn trớ tí sữa ra áo mà vẫn chơi bình thường, Gastroenterology,mild
+bé kêu đau bụng lâm râm xong xì hơi cái là thôi, Gastroenterology,mild
+mấy nay con đi tướt nhẹ phân không có mùi lạ mà vẫn tỉnh táo, Gastroenterology,mild
+bé ói mấy lần rồi không chịu ăn cứ ôm bụng than đau nhìn thương lắm, Gastroenterology,moderate
+con đi ngoài toàn nước cả ngày chắc hơn 5 6 lần người mệt thấy rõ, Gastroenterology,moderate
+bé nôn trớ liên tục uống nước vô là ói ra hết, Gastroenterology,moderate
+trời ơi con đi tướt xong mắt trũng xuống môi khô queo gọi không khóc nổi, Gastroenterology,severe
+bé ói với tiêu chảy cả đêm giờ lừ đừ tay chân lạnh ngắt, Gastroenterology,severe
+con đau bụng quằn quại rồi lả đi không chịu ăn uống gì hết, Gastroenterology,severe
+bé nhảy mũi sụt sịt chút xíu thôi chắc cảm gió nhẹ, ENT,mild
+con than đau họng mà vẫn ăn cơm được chỉ hơi nhăn mặt, ENT,mild
+bé chảy nước mũi đặc màu vàng mà chưa sốt, ENT,mild
+thằng nhỏ kêu ù tai chút rồi thôi vẫn coi tivi bình thường, ENT,mild
+bé sốt rồi than đau tai cứ lấy tay dụi hoài chắc viêm tai rồi, ENT,moderate
+con nghẹt mũi cả đêm thở bằng miệng khò khè ngủ không yên, ENT,moderate
+bé đau họng quá không chịu nuốt nước bọt cứ nhè ra, ENT,moderate
+trời ơi con đau tai la khóc thét rồi ói luôn người lả đi, ENT,severe
+bé sốt cao cổ họng sưng đỏ nuốt không được thở nghe khò khè, ENT,severe
+con tự nhiên cứng cổ sốt cao mắt lờ đờ em sợ quá, ENT,severe
+bé nổi mẩn đỏ ít ít ở tay chắc dị ứng sữa thôi, Dermatology,mild
+con bị rôm sảy lấm tấm sau lưng trời nóng quá mà, Dermatology,mild
+bé ngứa gãi chút xíu da hơi ửng hồng, Dermatology,mild
+thằng cu bị hăm tã đỏ mông xíu bôi thuốc là đỡ, Dermatology,mild
+bé nổi mề đay từng mảng ngứa quá cứ gãi hoài, Dermatology,moderate
+con nổi mụn nước lấm tấm quanh miệng với tay nhìn hơi ghê, Dermatology,moderate
+bé tróc da từng mảng đỏ rát kêu xót quá không cho đụng, Dermatology,moderate
+trời ơi con nổi mẩn khắp người môi sưng phù thở khó quá, Dermatology,severe
+bé nổi bóng nước đầy người rồi sốt cao lừ đừ, Dermatology,severe
+con ngứa dữ dội gãi rướm máu rồi mệt nằm một chỗ, Dermatology,severe
+bé sốt nhẹ rồi than đau đầu chắc cảm cúm thường thôi, Others,mild
+con bị tay chân miệng mà chỉ vài nốt ít ít vẫn chơi được, Others,mild
+bé té sưng trán chút xíu mà vẫn tỉnh táo, Others,mild
+thằng nhỏ bị muỗi chích sưng to mà không sốt, Others,mild
+bé sốt cao 2 ngày nay người mệt ăn ít nổi chấm đỏ đỏ, Others,moderate
+con bị tay chân miệng sốt rồi miệng lở đau không ăn được, Others,moderate
+bé té cầu thang xong kêu đau tay không nhấc lên nổi, Others,moderate
+trời ơi con sốt cao co giật mắt trợn lên em sợ quá, Others,severe
+bé nghi nuốt cục đồ chơi giờ khó thở tím tái rồi, Others,severe
+con sốt cao li bì da lạnh chân tay nổi bông em lay không dậy, Others,severe

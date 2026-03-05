@@ -1,0 +1,37 @@
+## Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+## Virtualenvs
+.venv/
+venv/
+
+## OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+## Jupyter
+.ipynb_checkpoints/
+
+## ML artefacts / outputs (usually large)
+checkpoints*/
+models*/
+artifacts*/
+kaggle*/
+processed*/
+*.pt
+*.ckpt
+*.onnx
+*.joblib
+
+## Reports / figures (optional: keep if you want to version them)
+*.png
+*.pdf
+
